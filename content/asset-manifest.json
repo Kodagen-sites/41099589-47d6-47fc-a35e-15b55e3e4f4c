@@ -1,0 +1,14 @@
+{
+  "bucket": "site-assets",
+  "projectId": "41099589-47d6-47fc-a35e-15b55e3e4f4c",
+  "ref": "",
+  "images": {
+    "scene-1-end": "https://zykgxmubadvmlxpkqrzd.supabase.co/storage/v1/object/public/site-assets/41099589-47d6-47fc-a35e-15b55e3e4f4c/images/scene-1-end.png",
+    "scene-1-start": "https://zykgxmubadvmlxpkqrzd.supabase.co/storage/v1/object/public/site-assets/41099589-47d6-47fc-a35e-15b55e3e4f4c/images/scene-1-start.png"
+  },
+  "videos": {
+    "scene-1": "https://zykgxmubadvmlxpkqrzd.supabase.co/storage/v1/object/public/site-assets/41099589-47d6-47fc-a35e-15b55e3e4f4c/videos/scene-1.mp4"
+  },
+  "frames": {},
+  "updatedAt": "2026-05-31T17:59:06.262Z"
+}
